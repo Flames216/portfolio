@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #09090b;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Mouse tekerleğinin aşağı doğru kayma animasyonu */
+@keyframes wheelScroll {
+  0% { transform: translateY(0); opacity: 1; }
+  50% { transform: translateY(8px); opacity: 0.2; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+.animate-wheel {
+  animation: wheelScroll 1.8s ease-in-out infinite;
+}
